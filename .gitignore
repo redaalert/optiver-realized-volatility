@@ -1,0 +1,14 @@
+# competition data and outputs: do not publish
+input/
+*.parquet
+*.csv
+*.zip
+
+# credentials
+kaggle.json
+.env
+
+# clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

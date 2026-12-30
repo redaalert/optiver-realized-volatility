@@ -1,0 +1,9 @@
+numpy
+pandas>=2.2
+pyarrow
+lightgbm>=4
+scikit-learn
+matplotlib
+joblib
+jupyterlab
+kaggle
