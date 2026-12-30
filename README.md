@@ -60,20 +60,6 @@ the **WAP** (weighted average price), which weights the best bid and ask by the 
 The notebook finds the data folder by itself. The test data visible before submission has only 3 rows;
 Kaggle swaps in the full hidden test set when it scores.
 
-## Run it on your own machine (optional)
-
-The competition data is not included here. With the
-[Kaggle API](https://github.com/Kaggle/kaggle-api) set up, run these from the repository folder:
-
-```bash
-pip install -r requirements.txt
-kaggle competitions download -c optiver-realized-volatility-prediction
-unzip optiver-realized-volatility-prediction.zip -d input/optiver-realized-volatility-prediction
-jupyter lab notebooks/
-```
-
-The full dataset is several gigabytes, and training takes a while on a laptop.
-
 ## Experiments
 
 The switches are at the top of the notebook. Change one, rerun, and compare the out-of-fold RMSPE.
@@ -112,11 +98,3 @@ The switches are at the top of the notebook. Change one, rerun, and compare the 
 └── README.md
 ```
 
-## Credits
-
-- The WAP extension, liquidity and volume-per-liquidity ideas come from
-  [Jacoby Jaeger's write-up](https://www.kaggle.com/competitions/optiver-realized-volatility-prediction/writeups/jacoby-jaeger-15th-place-interesting-features-no-p).
-  The implementation here is separate.
-- The ratio target also follows his approach.
-- Realized absolute variation, order book dispersion and the extra market summaries were inspired by
-  another public Kaggle notebook.
