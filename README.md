@@ -6,7 +6,7 @@ for the Kaggle competition
 
 **Private score: 0.21881** (RMSPE, lower is better)
 
-This was a **late submission**, made after the competition closed. The score corresponds to roughly the
+This was a **late submission**, made after the competition closed. The score corresponds to
 top 100 of about 4,000 teams on the final private leaderboard. It is not an official placement.
 
 ## The task
